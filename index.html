@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Metadatos Esenciales -->
+    <!-- CAMBIAR: Actualiza el título y la descripción para un SEO óptimo. -->
+    <title>Lic. Nazarena Busico — Psicóloga Psicoanalista | Consultas Moreno & Online</title>
+    <meta name="description" content="Nazarena Busico — Psicóloga psicoanalista. Consultas online y presenciales en Moreno. Acompañamiento en duelos, vínculos y procesos personales. Agenda tu consulta.">
+    <meta name="author" content="Lic. Nazarena Busico">
+    <link rel="canonical" href="https://www.dominio-profesional.com/"> <!-- CAMBIAR: URL del sitio web final -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (para redes sociales como Facebook) -->
+    <meta property="og:title" content="Lic. Nazarena Busico — Psicóloga Psicoanalista | Moreno & Online">
+    <meta property="og:description" content="Acompañamiento psicoanalítico profesional y cercano para procesos de autoconocimiento, duelo y vínculos afectivos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.dominio-profesional.com/"> <!-- CAMBIAR: URL del sitio web final -->
+    <meta property="og:image" content="https://www.dominio-profesional.com/assets/og-image.jpg"> <!-- CAMBIAR: URL de una imagen representativa (1200x630px) -->
+    <meta property="og:locale" content="es_ES">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lic. Nazarena Busico — Psicóloga Psicoanalista | Moreno & Online">
+    <meta name="twitter:description" content="Acompañamiento psicoanalítico profesional y cercano. Agenda tu consulta online o presencial en Moreno.">
+    <meta name="twitter:image" content="https://www.dominio-profesional.com/assets/twitter-image.jpg"> <!-- CAMBIAR: URL de una imagen para Twitter (similar a OG) -->
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>NB</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Lic. Nazarena Busico",
+      "jobTitle": "Psicóloga Psicoanalista",
+      "url": "https://www.dominio-profesional.com/",
+      "image": "https://www.dominio-profesional.com/assets/profile-photo.jpg",
+      "sameAs": [
+        "https://www.instagram.com/lic.nazarenabusico/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Moreno",
+        "addressRegion": "Buenos Aires",
+        "addressCountry": "AR"
+      },
+      "telephone": "+5491100000000",
+      "worksFor": {
+        "@type": "LocalBusiness",
+        "name": "Consultorio Lic. Nazarena Busico",
+        "telephone": "+5491100000000",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Moreno",
+          "addressRegion": "Buenos Aires",
+          "addressCountry": "AR",
+          "streetAddress": "Francisco Álvarez"
+        }
+      }
+    }
+    </script>
+    
+    <style>
+        /* ==============================================
+        RAÍZ Y VARIABLES GLOBALES
+        ==============================================
+        */
+        :root {
+            /* CAMBIAR: Paleta de colores principal. */
+            --bg: #FFFFFF;
+            --text: #111111;
+            --muted: #8d9294; /* Ajustado ligeramente para mejor contraste */
+            --blush: #F7E6E9;
+            --rose: #C94A60;
+            --warm: #FAF7F5; /* Aclarado para un fondo más sutil */
+            --glass: rgba(255, 255, 255, 0.6);
+            --border-light: #EDE7E3;
+
+            /* Tipografía */
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+
+            /* Transiciones y Sombras */
+            --transition-fast: 0.2s ease-in-out;
+            --transition-slow: 0.4s ease-in-out;
+            --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.05);
+            --shadow-medium: 0 8px 24px rgba(0, 0, 0, 0.08);
+            --shadow-glow: 0 0 15px rgba(201, 74, 96, 0.3);
+        }
+
+        /* ==============================================
+        RESETEO BÁSICO Y ESTILOS GLOBALES
+        ==============================================
+        */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            font-size: 16px;
+            overflow-x: hidden;
+        }
+
+        body.loading {
+            overflow: hidden;
+        }
+
+        /* Estilos de enfoque para accesibilidad */
+        :focus-visible {
+            outline: 2px solid var(--rose);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        /* ==============================================
+        TIPOGRAFÍA Y UTILIDADES
+        ==============================================
+        */
+        h1, h2, h3 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        h1 { font-size: clamp(2rem, 5vw, 3.25rem); }
+        h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom: 1.5rem; }
+        h3 { font-size: clamp(1.25rem, 3vw, 1.5rem); }
+
+        p {
+            max-width: 65ch;
+            color: var(--muted);
+        }
+        
+        a {
+            color: var(--rose);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section {
+            padding: 6rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--text);
+        }
+
+        .bg-warm {
+            background-color: var(--warm);
+        }
+        
+        .hidden-for-animation {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .hidden-for-animation { transition: none; }
+        }
+
+        /* ==============================================
+        COMPONENTES
+        ==============================================
+        */
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--rose);
+            color: var(--bg);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-glow);
+            text-decoration: none;
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text);
+            border: 1px solid var(--border-light);
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--blush);
+            border-color: var(--blush);
+            text-decoration: none;
+        }
+
+        /* ==============================================
+        PRELOADER
+        ==============================================
+        */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: var(--bg);
+            z-index: 10000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+        }
+
+        .preloader.fade-out {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .preloader-content {
+            text-align: center;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards 0.2s;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        .preloader-logo {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .preloader-subtitle {
+            font-size: 0.9rem;
+            color: var(--muted);
+            letter-spacing: 0.5px;
+            margin-bottom: 1.5rem;
+        }
+        
+        .progress-bar-container {
+            width: 200px;
+            height: 2px;
+            background-color: var(--border-light);
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            width: 0;
+            height: 100%;
+            background-color: var(--rose);
+            transition: width 2s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        /* ==============================================
+        HEADER
+        ==============================================
+        */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: background-color var(--transition-slow), box-shadow var(--transition-slow), padding var(--transition-slow);
+        }
+
+        .header.scrolled {
+            background-color: var(--glass);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-soft);
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            font-size: 1.25rem;
+            text-decoration: none;
+            color: var(--text);
+        }
+
+        .nav-menu {
+            display: none;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: var(--text);
+            text-decoration: none;
+            padding: 8px 16px;
+            position: relative;
+        }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 1px;
+            background-color: var(--rose);
+            transition: width var(--transition-fast);
+        }
+        
+        .nav-menu a:hover::after {
+            width: 60%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+        }
+        
+        .header-cta { display: none; }
+
+        .hamburger-menu {
+            background: none;
+            border: none;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .hamburger-menu .line {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--text);
+            margin: 5px 0;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        
+        .nav-open .hamburger-menu .line1 {
+            transform: translateY(7px) rotate(45deg);
+        }
+        .nav-open .hamburger-menu .line2 {
+            opacity: 0;
+        }
+        .nav-open .hamburger-menu .line3 {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+
+        /* ==============================================
+        HERO SECTION
+        ==============================================
+        */
+        .hero {
+            padding-top: 100px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background-color: var(--bg);
+            overflow: hidden;
+        }
+        
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .hero-content {
+            text-align: center;
+        }
+
+        .hero h1 {
+            margin-bottom: 1rem;
+        }
+        
+        .hero .subhead {
+            font-size: 1.125rem;
+            color: var(--muted);
+            max-width: 50ch;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .hero-image-wrapper {
+            position: relative;
+            height: 300px;
+            margin-top: 2rem;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* ==============================================
+        SOBRE MÍ
+        ==============================================
+        */
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .about-image-wrapper {
+            width: 250px;
+            height: 250px;
+            margin: 0 auto;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .about-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-content h2 {
+            margin-bottom: 1rem;
+        }
+
+        .about-content p {
+            margin-bottom: 2rem;
+        }
+
+        /* ==============================================
+        SERVICIOS
+        ==============================================
+        */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background-color: var(--bg);
+            padding: 2.5rem 2rem;
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            text-align: center;
+            transition: transform var(--transition-slow), box-shadow var(--transition-slow);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .service-card-icon {
+            color: var(--rose);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+
+        .service-card p {
+            margin: 0 auto 1.5rem;
+        }
+
+        /* ==============================================
+        BENEFICIOS
+        ==============================================
+        */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            text-align: center;
+        }
+
+        .benefit-item-icon {
+            color: var(--rose);
+            margin-bottom: 1rem;
+            height: 40px;
+        }
+        
+        .benefit-item h3 {
+            margin-bottom: 0.5rem;
+            color: var(--text);
+        }
+
+        /* ==============================================
+        TESTIMONIOS
+        ==============================================
+        */
+        .testimonial-slider {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        
+        .testimonial-slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        
+        .testimonial-slide {
+            min-width: 100%;
+            padding: 0 40px; /* Space for arrows */
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            text-align: center;
+        }
+        
+        .testimonial-slide.active {
+            opacity: 1;
+        }
+        
+        .testimonial-quote {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 1.25rem;
+            color: var(--text);
+            max-width: 60ch;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--muted);
+        }
+        
+        .slider-controls {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .slider-btn {
+            background: var(--bg);
+            border: 1px solid var(--border-light);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+        }
+
+        .slider-btn:hover {
+            background-color: var(--blush);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .slider-dots {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .slider-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--border-light);
+            margin: 0 5px;
+            cursor: pointer;
+            transition: background-color var(--transition-fast);
+        }
+        
+        .slider-dot.active {
+            background-color: var(--rose);
+        }
+
+        /* ==============================================
+        FAQ (PREGUNTAS FRECUENTES)
+        ==============================================
+        */
+        .faq-container {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            text-align: left;
+            padding: 1.5rem 0;
+            font-size: 1.125rem;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: var(--font-sans);
+        }
+
+        .faq-question-icon {
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+            margin-left: 1rem;
+        }
+
+        .faq-item.open .faq-question-icon {
+            transform: rotate(45deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+        }
+        
+        .faq-answer p {
+            padding: 0 0 1.5rem 0;
+        }
+
+        /* ==============================================
+        CHATBOT
+        ==============================================
+        */
+        .chatbot-container {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: var(--bg);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            box-shadow: var(--shadow-medium);
+            overflow: hidden;
+        }
+
+        .chat-window {
+            height: 400px;
+            overflow-y: auto;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .message {
+            max-width: 80%;
+            padding: 10px 16px;
+            border-radius: 18px;
+            line-height: 1.5;
+        }
+
+        .bot-message {
+            background-color: var(--warm);
+            color: var(--text);
+            align-self: flex-start;
+            border-bottom-left-radius: 4px;
+        }
+
+        .user-message {
+            background-color: var(--rose);
+            color: var(--bg);
+            align-self: flex-end;
+            border-bottom-right-radius: 4px;
+        }
+        
+        .bot-typing {
+            align-self: flex-start;
+            color: var(--muted);
+            font-style: italic;
+        }
+
+        .chat-input-area {
+            display: flex;
+            border-top: 1px solid var(--border-light);
+        }
+
+        #chat-input {
+            flex-grow: 1;
+            border: none;
+            padding: 1rem 1.5rem;
+            font-size: 1rem;
+            outline: none;
+            background-color: var(--bg);
+        }
+        
+        #chat-send-btn {
+            background-color: var(--rose);
+            border: none;
+            padding: 0 1.5rem;
+            cursor: pointer;
+            color: var(--bg);
+            display: flex;
+            align-items: center;
+            transition: background-color var(--transition-fast);
+        }
+        
+        #chat-send-btn:hover {
+            background-color: #b04256;
+        }
+        #chat-send-btn:disabled {
+            background-color: var(--muted);
+            cursor: not-allowed;
+        }
+
+        /* ==============================================
+        CONTACTO
+        ==============================================
+        */
+        .contact-container {
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contact-container .section-title {
+            margin-bottom: 1rem;
+        }
+
+        .contact-container p {
+            max-width: 60ch;
+            margin: 0 auto 2.5rem;
+        }
+        
+        .contact-btn {
+            margin-top: 1rem;
+        }
+
+        /* ==============================================
+        FOOTER
+        ==============================================
+        */
+        .footer {
+            padding: 4rem 0 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-serif);
+            margin-bottom: 1rem;
+            color: var(--text);
+            font-size: 1.2rem;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-col a {
+            color: var(--muted);
+        }
+        
+        .footer-col a:hover {
+            color: var(--rose);
+        }
+
+        .footer-socials {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-socials a {
+            color: var(--muted);
+        }
+
+        .footer-socials a:hover {
+            color: var(--rose);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--border-light);
+            padding-top: 2rem;
+        }
+
+        .footer-bottom p {
+            margin: 0 auto;
+            max-width: 100%;
+        }
+
+        /* ==============================================
+        BOTONES FLOTANTES
+        ==============================================
+        */
+        .floating-buttons {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .floating-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background-color: var(--rose);
+            color: var(--bg);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: var(--shadow-medium);
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+            animation: pulse 2s infinite ease-in-out 1s;
+        }
+        
+        .floating-btn:hover {
+            transform: scale(1.1);
+            box-shadow: var(--shadow-glow);
+            animation-play-state: paused;
+        }
+
+        .floating-btn.instagram {
+            background-color: var(--bg);
+            color: var(--text);
+            border: 1px solid var(--border-light);
+            animation-delay: 0s;
+            animation: none;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* ==============================================
+        DISEÑO RESPONSIVE (MEDIA QUERIES)
+        ==============================================
+        */
+        
+        @media (min-width: 768px) {
+            /* Header */
+            .hamburger-menu { display: none; }
+            .nav-menu {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+            }
+            .header-cta { display: block; margin-left: 1.5rem; }
+            .mobile-nav-menu { display: none; }
+
+            /* Hero */
+            .hero-container {
+                grid-template-columns: 1fr 1fr;
+                gap: 4rem;
+                text-align: left;
+            }
+            .hero-content {
+                text-align: left;
+            }
+            .hero .subhead { margin: 0 0 2rem 0; }
+            .hero-actions { justify-content: flex-start; }
+            .hero-image-wrapper { height: auto; max-height: 80vh; margin-top: 0; }
+
+            /* Sobre mí */
+            .about-container {
+                grid-template-columns: 300px 1fr;
+                gap: 4rem;
+                text-align: left;
+            }
+            .about-image-wrapper { margin: 0; }
+            .about-content { text-align: left; }
+
+            /* Servicios */
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            /* Beneficios */
+            .benefits-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            /* Footer */
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+                max-width: 700px;
+                margin: 0 auto 3rem;
+                text-align: left;
+            }
+            .footer-col ul {
+                text-align: left;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            /* Ajustes finos para pantallas grandes */
+            .container { padding: 0; }
+            .hero-container {
+                grid-template-columns: 500px 1fr;
+            }
+            .hero-content {
+                order: 1; /* Pone el texto a la derecha */
+            }
+        }
+        
+        /* Estilos para el menú móvil abierto */
+        .mobile-nav-menu {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: var(--bg);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+
+        .nav-open .mobile-nav-menu {
+            transform: translateX(0);
+        }
+
+        .mobile-nav-menu ul {
+            list-style: none;
+            text-align: center;
+        }
+
+        .mobile-nav-menu li {
+            margin-bottom: 2rem;
+        }
+        
+        .mobile-nav-menu a {
+            font-size: 1.5rem;
+            color: var(--text);
+            text-decoration: none;
+            font-family: var(--font-serif);
+        }
+        
+        @media (min-width: 768px) {
+            .mobile-nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="loading">
+
+    <!-- ===== PRELOADER ===== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <!-- CAMBIAR: Nombre y subtítulo del preloader -->
+            <div class="preloader-logo">Nazarena Busico</div>
+            <div class="preloader-subtitle">Psicóloga Psicoanalista</div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <!-- CAMBIAR: Logo o nombre -->
+            <a href="#" class="logo">NB.</a>
+            <nav class="main-nav">
+                <ul class="nav-menu">
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#chatbot">Asistente AI</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <!-- CAMBIAR: Enlace de WhatsApp -->
+                <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="btn btn-primary header-cta">Agendar consulta</a>
+                <button class="hamburger-menu" id="hamburgerMenu" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobileNavMenu">
+                    <span class="line line1"></span>
+                    <span class="line line2"></span>
+                    <span class="line line3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ===== MENÚ MÓVIL ===== -->
+    <div class="mobile-nav-menu" id="mobileNavMenu" role="dialog" aria-modal="true">
+        <nav>
+            <ul>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#chatbot">Asistente AI</a></li>
+                <li><a href="#contact">Contacto</a></li>
+                <li>
+                    <!-- CAMBIAR: Enlace de WhatsApp -->
+                    <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: 2rem;">Agendar consulta</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <!-- ===== SECCIÓN HERO ===== -->
+        <section class="hero" id="home">
+            <div class="container hero-container">
+                <div class="hero-content hidden-for-animation">
+                    <!-- CAMBIAR: Textos del hero -->
+                    <h1>Acompañamiento psicoanalítico profesional y cercano</h1>
+                    <p class="subhead">Consultas online y presenciales en Moreno — Francisco Álvarez.</p>
+                    <div class="hero-actions">
+                         <!-- CAMBIAR: Enlace de WhatsApp -->
+                        <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Agendar consulta</a>
+                        <a href="#about" class="btn btn-secondary">Conocer más</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper hidden-for-animation" style="transition-delay: 0.2s;">
+                    <!-- CAMBIAR: Imagen principal. Usar fotos naturales. Dimensiones recomendadas: 800x1000px. -->
+                    <img src="https://images.unsplash.com/photo-1581093450021-986a366d2a71?q=80&w=1887&auto=format&fit=crop" 
+                         alt="Psicóloga en un consultorio cálido y luminoso" 
+                         class="hero-image"
+                         loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN SOBRE MÍ ===== -->
+        <section class="section" id="about">
+            <div class="container about-container">
+                <div class="about-image-wrapper hidden-for-animation">
+                    <!-- CAMBIAR: Foto de perfil profesional. Dimensiones recomendadas: 600x600px. -->
+                    <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=2071&auto=format&fit=crop" 
+                         alt="Retrato de la Lic. Nazarena Busico" 
+                         class="about-image"
+                         loading="lazy">
+                </div>
+                <div class="about-content hidden-for-animation" style="transition-delay: 0.2s;">
+                    <!-- CAMBIAR: Título y texto de presentación -->
+                    <h2>Lic. Nazarena Busico — Psicóloga Psicoanalista</h2>
+                    <p>Soy psicóloga clínica con orientación psicoanalítica. Acompaño personas en procesos de autoconocimiento, duelo y vínculos afectivos. Mi enfoque es ofrecer un espacio seguro y confidencial para el trabajo personal, en sesiones individualizadas con modalidad presencial y virtual.</p>
+                    <a href="#services" class="btn btn-secondary">Ver servicios</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== SECCIÓN SERVICIOS ===== -->
+        <section class="section bg-warm" id="services">
+            <div class="container">
+                <h2 class="section-title hidden-for-animation">Servicios Terapéuticos</h2>
+                <div class="services-grid">
+                    <!-- CAMBIAR: Contenido de cada tarjeta de servicio -->
+                    <!-- Tarjeta 1 -->
+                    <div class="service-card hidden-for-animation">
+                        <div class="service-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a6.5 6.5 0 0 0 0-13 6.5 6.5 0 0 0 0 13ZM20 16.5A8.5 8.5 0 0 0 3.5 8"/></svg>
+                        </div>
+                        <h3>Consultas individuales</h3>
+                        <p>Sesiones semanales o puntuales, online o presenciales, adaptadas a tus necesidades.</p>
+                        <a href="#contact">Saber más</a>
+                    </div>
+                    <!-- Tarjeta 2 -->
+                    <div class="service-card hidden-for-animation" style="transition-delay: 0.1s;">
+                        <div class="service-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <h3>Acompañamiento en Duelos</h3>
+                        <p>Un espacio seguro y profesional para elaborar pérdidas y transiciones vitales.</p>
+                        <a href="#contact">Saber más</a>
+                    </div>
+                    <!-- Tarjeta 3 -->
+                    <div class="service-card hidden-for-animation" style="transition-delay: 0.2s;">
+                        <div class="service-card-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Orientación en Vínculos</h3>
+                        <p>Trabajo terapéutico focalizado en relaciones de pareja, familia y crianza.</p>
+                        <a href="#contact">Saber más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN BENEFICIOS ===== -->
+        <section class="section" id="benefits">
+            <div class="container">
+                <h2 class="section-title hidden-for-animation">Un Espacio Para Vos</h2>
+                <div class="benefits-grid">
+                    <!-- CAMBIAR: Contenido de los beneficios -->
+                    <div class="benefit-item hidden-for-animation">
+                        <div class="benefit-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </div>
+                        <h3>Acompañamiento Seguro</h3>
+                        <p>Un entorno de total confidencialidad y respeto por tu historia.</p>
+                    </div>
+                    <div class="benefit-item hidden-for-animation" style="transition-delay: 0.1s;">
+                        <div class="benefit-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        </div>
+                        <h3>Enfoque Humano</h3>
+                        <p>Una escucha activa y empática, centrada en tu singularidad.</p>
+                    </div>
+                    <div class="benefit-item hidden-for-animation" style="transition-delay: 0.2s;">
+                        <div class="benefit-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                        </div>
+                        <h3>Experiencia Clínica</h3>
+                        <p>Práctica profesional sólida y formación continua en psicoanálisis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN TESTIMONIOS ===== -->
+        <section class="section bg-warm" id="testimonials">
+            <div class="container">
+                <h2 class="section-title hidden-for-animation">Testimonios</h2>
+                <div class="testimonial-slider hidden-for-animation" id="testimonialSlider" role="region" aria-label="Carrusel de testimonios">
+                    <div class="testimonial-slides">
+                        <!-- CAMBIAR: Contenido de los testimonios -->
+                        <div class="testimonial-slide active">
+                            <p class="testimonial-quote">“Gracias al espacio terapéutico con Nazarena encontré nuevas formas de comprender mis vínculos y sentirme mejor conmigo misma.”</p>
+                            <p class="testimonial-author">— M.F.</p>
+                        </div>
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">“Su calidez y profesionalismo me ayudaron a transitar un momento muy difícil. La recomiendo sin dudarlo.”</p>
+                            <p class="testimonial-author">— J.P.</p>
+                        </div>
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">“Las sesiones online fueron un gran descubrimiento. Pude sostener mi terapia con total comodidad y confianza.”</p>
+                            <p class="testimonial-author">— S.G.</p>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-btn prev-btn" aria-label="Testimonio anterior">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
+                        <button class="slider-btn next-btn" aria-label="Siguiente testimonio">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="slider-dots hidden-for-animation" id="sliderDots"></div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN FAQ (PREGUNTAS FRECUENTES) ===== -->
+        <section class="section" id="faq">
+            <div class="container faq-container">
+                <h2 class="section-title hidden-for-animation">Preguntas Frecuentes</h2>
+                <div class="faq-list hidden-for-animation">
+                    <!-- CAMBIAR: Preguntas y respuestas -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Cómo agendo una primera consulta?</span>
+                            <span class="faq-question-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Puedes hacer clic en cualquier botón de "Agendar consulta" para enviarme un mensaje directo por WhatsApp. Coordinaremos por ese medio un primer encuentro.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Atendés de forma online?</span>
+                            <span class="faq-question-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sí, utilizo plataformas seguras de videollamada para realizar las sesiones a distancia, garantizando la misma confidencialidad y calidad que en un encuentro presencial.</p>
+                        </div>
+                    </div>
+                     <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Cuáles son los medios de pago?</span>
+                            <span class="faq-question-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Las sesiones se pueden abonar mediante transferencia bancaria, Mercado Pago o en efectivo para consultas presenciales. Se conversa en la primera entrevista.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN CHATBOT ===== -->
+        <section class="section bg-warm" id="chatbot">
+            <div class="container">
+                <h2 class="section-title hidden-for-animation">Asistente Virtual</h2>
+                <div class="chatbot-container hidden-for-animation">
+                    <div class="chat-window" id="chat-window">
+                        <!-- Messages will be appended here -->
+                    </div>
+                    <div class="chat-input-area">
+                        <input type="text" id="chat-input" placeholder="Escribe tu pregunta aquí..." autocomplete="off">
+                        <button id="chat-send-btn" aria-label="Enviar mensaje">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN CONTACTO ===== -->
+        <section class="section" id="contact">
+            <div class="container contact-container">
+                <div class="contact-content hidden-for-animation">
+                    <h2 class="section-title">¿Damos el primer paso?</h2>
+                    <p>Tu consulta es bienvenida. Escribime para coordinar una primera entrevista y conversar sobre lo que te sucede. El espacio es confidencial y seguro.</p>
+                    <!-- CAMBIAR: Enlace de WhatsApp -->
+                    <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="btn btn-primary contact-btn">Enviar un mensaje</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer bg-warm" id="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Horarios -->
+                <div class="footer-col hidden-for-animation">
+                    <h4>Horarios de Atención</h4>
+                    <ul>
+                        <!-- CAMBIAR: Horarios -->
+                        <li>Lunes a Viernes</li>
+                        <li>9:00 a 20:00 hs</li>
+                        <li>(Con cita previa)</li>
+                    </ul>
+                </div>
+                <!-- Columna 2: Legal -->
+                <div class="footer-col hidden-for-animation" style="transition-delay: 0.1s;">
+                    <h4>Información</h4>
+                     <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-socials hidden-for-animation">
+                 <!-- CAMBIAR: Enlace a Instagram -->
+                 <a href="https://www.instagram.com/lic.nazarenabusico/" target="_blank" rel="noopener noreferrer" aria-label="Visitar perfil de Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                 </a>
+            </div>
+
+            <div class="footer-bottom hidden-for-animation">
+                <!-- CAMBIAR: Nombre y año -->
+                <p>&copy; 2024 Lic. Nazarena Busico — Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BOTONES FLOTANTES ===== -->
+    <div class="floating-buttons">
+        <!-- CAMBIAR: Enlace a Instagram -->
+        <a href="https://www.instagram.com/lic.nazarenabusico/" target="_blank" rel="noopener noreferrer" class="floating-btn instagram" title="Ver en Instagram" aria-label="Visitar perfil de Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <!-- CAMBIAR: Enlace de WhatsApp -->
+        <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="floating-btn" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        </a>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+
+        // --- MANEJO DEL PRELOADER ---
+        const preloader = document.getElementById('preloader');
+        const progressBar = document.getElementById('progressBar');
+        
+        window.addEventListener('load', () => {
+            progressBar.style.width = '100%';
+            
+            setTimeout(() => {
+                preloader.classList.add('fade-out');
+                document.body.classList.remove('loading');
+            }, 2300);
+            
+            setTimeout(() => {
+                preloader.style.display = 'none';
+            }, 3100);
+        });
+
+        // --- HEADER DINÁMICO ---
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // --- MENÚ MÓVIL (HAMBURGUESA) ---
+        const hamburgerMenu = document.getElementById('hamburgerMenu');
+        const mobileNavMenu = document.getElementById('mobileNavMenu');
+        const body = document.body;
+
+        hamburgerMenu.addEventListener('click', () => {
+            const isExpanded = hamburgerMenu.getAttribute('aria-expanded') === 'true';
+            hamburgerMenu.setAttribute('aria-expanded', !isExpanded);
+            body.classList.toggle('nav-open');
+        });
+        
+        mobileNavMenu.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A') {
+                body.classList.remove('nav-open');
+                hamburgerMenu.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        // --- ANIMACIONES ON-SCROLL ---
+        const animatedElements = document.querySelectorAll('.hidden-for-animation');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+        animatedElements.forEach(el => observer.observe(el));
+
+        // --- SLIDER DE TESTIMONIOS ---
+        const slider = document.getElementById('testimonialSlider');
+        if (slider) {
+            const slides = slider.querySelectorAll('.testimonial-slide');
+            const nextBtn = slider.querySelector('.next-btn');
+            const prevBtn = slider.querySelector('.prev-btn');
+            const dotsContainer = document.getElementById('sliderDots');
+            let currentIndex = 0;
+            let autoplayInterval;
+
+            slides.forEach((_, i) => {
+                const dot = document.createElement('button');
+                dot.classList.add('slider-dot');
+                if (i === 0) dot.classList.add('active');
+                dot.setAttribute('aria-label', `Ir al testimonio ${i + 1}`);
+                dot.addEventListener('click', () => {
+                    goToSlide(i);
+                    resetAutoplay();
+                });
+                dotsContainer.appendChild(dot);
+            });
+            const dots = dotsContainer.querySelectorAll('.slider-dot');
+
+            function updateSlider() {
+                const slidesContainer = slider.querySelector('.testimonial-slides');
+                slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+                slides.forEach(slide => slide.classList.remove('active'));
+                slides[currentIndex].classList.add('active');
+                dots.forEach(dot => dot.classList.remove('active'));
+                dots[currentIndex].classList.add('active');
+            }
+
+            function goToSlide(index) {
+                currentIndex = (index + slides.length) % slides.length;
+                updateSlider();
+            }
+
+            nextBtn.addEventListener('click', () => {
+                goToSlide(currentIndex + 1);
+                resetAutoplay();
+            });
+            prevBtn.addEventListener('click', () => {
+                goToSlide(currentIndex - 1);
+                resetAutoplay();
+            });
+            
+            function startAutoplay() {
+                autoplayInterval = setInterval(() => { goToSlide(currentIndex + 1); }, 5000);
+            }
+            function stopAutoplay() { clearInterval(autoplayInterval); }
+            function resetAutoplay() {
+                stopAutoplay();
+                startAutoplay();
+            }
+
+            slider.addEventListener('mouseenter', stopAutoplay);
+            slider.addEventListener('mouseleave', startAutoplay);
+            startAutoplay();
+            updateSlider();
+        }
+
+        // --- ACCORDION DE FAQ ---
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+            question.addEventListener('click', () => {
+                const isOpen = item.classList.contains('open');
+                faqItems.forEach(i => {
+                    i.classList.remove('open');
+                    i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    i.querySelector('.faq-answer').style.maxHeight = null;
+                });
+                if (!isOpen) {
+                    item.classList.add('open');
+                    question.setAttribute('aria-expanded', 'true');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+
+        // --- CHATBOT CON GEMINI ---
+        const chatWindow = document.getElementById('chat-window');
+        const chatInput = document.getElementById('chat-input');
+        const chatSendBtn = document.getElementById('chat-send-btn');
+        const API_KEY = 'AIzaSyAWR5QstOzmkf875GKm_A0e20Qva0uMwgU'; // API Key proporcionada
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${API_KEY}`;
+        
+        const systemPrompt = `Eres un asistente virtual amable y profesional para la página web de la psicóloga Lic. Nazarena Busico. Tu objetivo es responder preguntas de los visitantes basándote ÚNICAMENTE en la siguiente información y dirigir a los usuarios a agendar una consulta o visitar sus redes sociales. No debes dar consejos médicos, psicológicos, ni opiniones personales. Si no sabes la respuesta o te preguntan algo fuera de este contexto, responde amablemente que no tienes esa información y sugiere contactar a la licenciada directamente por WhatsApp para una respuesta más detallada.
+        **Información de la Página:**
+        - **Profesional:** Lic. Nazarena Busico, Psicóloga con orientación psicoanalítica.
+        - **Servicios:** Consultas individuales, acompañamiento en duelos y transiciones, orientación en vínculos y familia.
+        - **Modalidad:** Online (virtual) y presencial.
+        - **Ubicación:** Moreno (Francisco Álvarez), Buenos Aires.
+        - **Contacto Principal:** A través de WhatsApp. El enlace es https://wa.me/5491100000000.
+        - **Redes Sociales:** Instagram @lic.nazarenabusico.
+        - **FAQ:** Para agendar, se debe hacer clic en 'Agendar consulta' o escribir por WhatsApp. Se atiende online a través de plataformas seguras. Los medios de pago son transferencia, Mercado Pago o efectivo.
+        - **Tono:** Mantén un tono cálido, profesional y cercano. Siempre finaliza tus respuestas de manera útil, por ejemplo, sugiriendo 'Si quieres saber más, te invito a agendar una primera consulta por WhatsApp' o 'Puedes ver más sobre su trabajo en su perfil de Instagram'.`;
+        
+        // Función para añadir mensajes a la ventana de chat
+        function addMessage(text, sender) {
+            const messageElement = document.createElement('div');
+            messageElement.classList.add('message', `${sender}-message`);
+            messageElement.textContent = text;
+            chatWindow.appendChild(messageElement);
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+        }
+
+        // Función para mostrar el indicador de "escribiendo..."
+        function showTypingIndicator() {
+            const typingElement = document.createElement('div');
+            typingElement.classList.add('bot-typing');
+            typingElement.id = 'typing-indicator';
+            typingElement.textContent = 'Asistente escribiendo...';
+            chatWindow.appendChild(typingElement);
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+        }
+        
+        // Función para ocultar el indicador
+        function hideTypingIndicator() {
+            const typingIndicator = document.getElementById('typing-indicator');
+            if (typingIndicator) {
+                typingIndicator.remove();
+            }
+        }
+
+        // Función para llamar a la API de Gemini
+        async function callGeminiAPI(userQuery) {
+            chatSendBtn.disabled = true;
+            showTypingIndicator();
+            
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Error de la API: ${response.statusText}`);
+                }
+
+                const result = await response.json();
+                const botResponse = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                
+                hideTypingIndicator();
+                addMessage(botResponse || "Lo siento, no pude procesar tu solicitud en este momento.", 'bot');
+
+            } catch (error) {
+                console.error("Error al llamar a la API de Gemini:", error);
+                hideTypingIndicator();
+                addMessage("Hubo un problema de conexión. Por favor, intenta de nuevo más tarde.", 'bot');
+            } finally {
+                chatSendBtn.disabled = false;
+                chatInput.focus();
+            }
+        }
+
+        // Manejar el envío de mensajes
+        function handleSendMessage() {
+            const userText = chatInput.value.trim();
+            if (userText) {
+                addMessage(userText, 'user');
+                callGeminiAPI(userText);
+                chatInput.value = '';
+            }
+        }
+
+        chatSendBtn.addEventListener('click', handleSendMessage);
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                handleSendMessage();
+            }
+        });
+        
+        // Mensaje inicial del Bot
+        addMessage("¡Hola! Soy el asistente virtual de la Lic. Nazarena Busico. ¿Cómo puedo ayudarte con la información de esta página?", 'bot');
+    });
+    </script>
+</body>
+</html>
+
